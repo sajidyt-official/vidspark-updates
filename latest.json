@@ -1,0 +1,10 @@
+{
+ "version": "3.2.1",
+ "notes": [
+  "Clips take turns: none comes back before all were shown",
+  "Photo first when a name is said, then that person's clips",
+  "10 new transitions, with their own tab",
+  "Circle: choose how many minutes apart",
+  "Full screen preview, Light look, Roman Urdu"
+ ]
+}
