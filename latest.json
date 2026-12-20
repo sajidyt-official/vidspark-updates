@@ -1,11 +1,11 @@
 {
- "version": "3.2.2",
+ "version": "3.2.3",
  "notes": [
   "Clips take turns: none comes back before all were shown",
   "Photo first when a name is said, then that person's clips",
   "10 new transitions, with their own tab",
   "Circle: choose how many minutes apart",
-  "Faster videos with and without a graphics card",
+  "Faster videos with and without a graphics card (same picture)",
   "Full screen preview, Light look, Roman Urdu"
  ]
 }
