@@ -1,6 +1,6 @@
 {
- "version": "3.2.7",
+ "version": "3.2.8",
  "notes": [
-  "Check photos: use your own photos for a whole person at once"
+  "Use my photos now opens the photo window; the photo check time is not counted in the video's time"
  ]
 }
