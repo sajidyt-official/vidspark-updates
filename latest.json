@@ -1,6 +1,6 @@
 {
- "version": "3.2.8",
+ "version": "3.2.9",
  "notes": [
-  "Use my photos now opens the photo window; the photo check time is not counted in the video's time"
+  "Whole voiceover is heard even when the mp3 has broken spots; closing the app stops the video; background and music are given again after each start; an old video can no longer mix into a new one"
  ]
 }
