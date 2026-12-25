@@ -1,6 +1,7 @@
 {
- "version": "3.2.9",
+ "version": "4.0.1",
  "notes": [
-  "Whole voiceover is heard even when the mp3 has broken spots; closing the app stops the video; background and music are given again after each start; an old video can no longer mix into a new one"
+  "New premium sounds (40), Subscribe button, 8 Spotlight name designs with loop, Live Preview matches the video, many fixes",
+  "This version needs the new VidSpark PRO Setup 4.0.1 once"
  ]
 }
