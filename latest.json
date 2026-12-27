@@ -1,9 +1,9 @@
 {
- "version": "4.0.2",
+ "version": "4.0.3",
  "notes": [
-  "New: Effects tab with 18 filters and 31 effects (Old Film, Snow, Gold Dust, Fire Embers, Film Burn...), only on your video clips",
-  "Every filter and effect has its own strength, with a live preview",
-  "Faster: clips are made quicker, most of all with an NVIDIA card",
+  "New: Stock footage (Clips tab). When the voice speaks about a hospital, a court, money or the sea, a fitting free clip comes at that word. You choose how much, up to 30 %",
+  "Stock footage needs your own free Pixabay key: pixabay.com/api/docs. It is off until you switch it on, and your key stays on your PC",
+  "Fixed: in longer videos the clips ran up to 1.5 seconds ahead of the voice",
   "Older than 4.0.1? Install the VidSpark PRO Setup once from: github.com/sajidyt-official/vidspark-updates/releases/latest"
  ]
 }
