@@ -1,7 +1,9 @@
 {
- "version": "4.0.1",
+ "version": "4.0.2",
  "notes": [
-  "New: 40 premium sounds, Subscribe button, 8 Spotlight name designs, Live Preview matches the video, many fixes",
-  "Old version? Install the new VidSpark PRO Setup 4.0.1 once from: github.com/sajidyt-official/vidspark-updates/releases/latest"
+  "New: Effects tab with 18 filters and 31 effects (Old Film, Snow, Gold Dust, Fire Embers, Film Burn...), only on your video clips",
+  "Every filter and effect has its own strength, with a live preview",
+  "Faster: clips are made quicker, most of all with an NVIDIA card",
+  "Older than 4.0.1? Install the VidSpark PRO Setup once from: github.com/sajidyt-official/vidspark-updates/releases/latest"
  ]
 }
